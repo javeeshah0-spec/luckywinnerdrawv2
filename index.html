@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuckyWinnerDrawV2 - Javeed's Official Lucky Draw (Tokens 001-999)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🏆 Javeed's Lucky Draw V2</h1>
+            <p class="tagline">Official Lucky Draw — Tokens 001 to 999 Active!</p>
+        </div>
+    </header>
+
+    <main class="main container">
+        <!-- Ad Integration Top Placeholder -->
+        <div class="ad-banner top-ad">
+            <span>📢 Sponsored Ad (Support Free Entries)</span>
+        </div>
+
+        <!-- Draw Section -->
+        <section class="card draw-section">
+            <h2>🎯 Live Lucky Draw (Tokens 001-999)</h2>
+            <p id="tokenStats">All tokens from 001 to 999 are actively included in the lucky draw pool.</p>
+            
+            <div class="participants-box">
+                <h3>Recently Claimed Tokens</h3>
+                <ul id="participantList" class="participant-list">
+                    <!-- Populated via JS -->
+                </ul>
+                <div class="add-participant">
+                    <input type="text" id="newParticipantName" placeholder="Enter your name to claim token">
+                    <button id="addParticipantBtn" class="btn secondary-btn">Claim Token</button>
+                </div>
+            </div>
+
+            <div class="winner-display" id="winnerDisplay">
+                <span class="winner-label">Winner from Tokens 001-999 will appear here!</span>
+            </div>
+
+            <button id="pickWinnerBtn" class="btn primary-btn">🎲 Pick Random Winning Token</button>
+        </section>
+
+        <!-- Payment Methods Section -->
+        <section class="card payment-section">
+            <h2>💳 Official Payment Methods</h2>
+            <p>Secure your token (001-999) using Pakistan's trusted mobile wallets.</p>
+            
+            <div class="payment-grid">
+                <div class="payment-card jazzcash">
+                    <div class="payment-icon">📱</div>
+                    <h3>JazzCash</h3>
+                    <p>Send to: <strong>0300-1234567</strong></p>
+                    <p class="account-name">Title: Javeed Ahmed</p>
+                    <button class="btn payment-btn" onclick="payVia('JazzCash')">Pay via JazzCash</button>
+                </div>
+
+                <div class="payment-card easypaisa">
+                    <div class="payment-icon">💳</div>
+                    <h3>EasyPaisa</h3>
+                    <p>Send to: <strong>0345-7654321</strong></p>
+                    <p class="account-name">Title: Javeed Ahmed</p>
+                    <button class="btn payment-btn" onclick="payVia('EasyPaisa')">Pay via EasyPaisa</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Legal & Free Entry Section -->
+        <section class="card legal-section">
+            <h2>⚖️ Legal Compliance & Free Entry</h2>
+            <p>No Purchase Necessary. Tokens 001 through 999 are available via AMOE.</p>
+            <div class="free-entry-box">
+                <h3>Alternative Method of Entry (AMOE) / Free Entry</h3>
+                <p>Send a postcard with your Full Name, Phone Number, and Preferred Token Number (001-999) to:</p>
+                <address>
+                    Javeed Lucky Draw V2 Office, Suite #4, Main Market, Lahore, Pakistan.
+                </address>
+                <p class="legal-note">Free entries have an equal chance of winning as paid entries. Void where prohibited.</p>
+            </div>
+        </section>
+
+        <!-- Ad Integration Bottom Placeholder -->
+        <div class="ad-banner bottom-ad">
+            <span>📢 Sponsored Advertisement</span>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Javeed's LuckyWinnerDrawV2. Tokens 001-999 Included.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
